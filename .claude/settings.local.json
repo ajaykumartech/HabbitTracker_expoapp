@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(launchctl limit *)",
+      "Bash(sysctl kern.maxfiles kern.maxfilesperproc)"
+    ]
+  }
+}
