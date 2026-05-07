@@ -47,6 +47,7 @@ export function useAuth() {
 
   const logout = () => {
     authStorage.clear();
+    qc.setQueryData(['auth', 'me'], null);
     qc.clear();
   };
 
